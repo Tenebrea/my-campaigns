@@ -1,0 +1,59 @@
+{
+	"nodes": [
+		{
+			"id": "92a4032b42fe09e0",
+			"type": "file",
+			"file": "Campaign 1/Роды/Аринвер.md",
+			"x": -440,
+			"y": -540,
+			"width": 400,
+			"height": 560
+		},
+		{
+			"id": "c08265605153f8db",
+			"type": "file",
+			"file": "Campaign 1/Локации/Черный рынок.md",
+			"x": -440,
+			"y": 60,
+			"width": 400,
+			"height": 560
+		},
+		{
+			"id": "2202ebb9b35ccc3d",
+			"type": "file",
+			"file": "Campaign 1/НПС/Дагулт Неверэмбер.md",
+			"x": 20,
+			"y": 60,
+			"width": 400,
+			"height": 560
+		},
+		{
+			"id": "bbaec203a5f9731a",
+			"type": "file",
+			"file": "Campaign 1/НПС/Триан Рандор.md",
+			"x": 500,
+			"y": 60,
+			"width": 400,
+			"height": 560
+		},
+		{
+			"id": "00a5460a86f59ff0",
+			"type": "file",
+			"file": "Campaign 1/НПС/Элиза Аринвер.md",
+			"x": 20,
+			"y": -540,
+			"width": 400,
+			"height": 560
+		},
+		{
+			"id": "b4310bb75f3e36a7",
+			"type": "file",
+			"file": "Campaign 1/Города/Невервинтер.md",
+			"x": 500,
+			"y": -540,
+			"width": 400,
+			"height": 560
+		}
+	],
+	"edges": []
+}
